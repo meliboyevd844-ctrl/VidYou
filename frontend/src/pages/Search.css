@@ -1,0 +1,15 @@
+.search-header {
+  padding: 24px 20px 4px;
+}
+.search-header__label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--signal);
+}
+.search-header__query {
+  margin: 6px 0 0;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text);
+}

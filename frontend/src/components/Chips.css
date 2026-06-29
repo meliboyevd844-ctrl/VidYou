@@ -1,0 +1,50 @@
+.chips-container {
+  width: 100%;
+  padding: 12px 24px;
+  background: var(--bg);
+  position: sticky;
+  top: 56px; /* below the sticky header */
+  z-index: 20;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+/* Hide scrollbar */
+.chips-container::-webkit-scrollbar {
+  display: none;
+}
+.chips-container {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.chips-wrapper {
+  display: flex;
+  gap: 12px;
+}
+
+.chip {
+  background: var(--bg-hover);
+  color: var(--text);
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+
+.chip:hover {
+  background: #3f3f3f;
+}
+
+.chip--active {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.chip--active:hover {
+  background: var(--text);
+}
